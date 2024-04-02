@@ -1,4 +1,4 @@
 Welcome to the ninaexporter wiki!
 ![jst_dash_preview](https://github.com/jazzyoki/ninaexporter/assets/70711565/d23c5669-5cce-49e3-8955-d45c412be7b8)
-````
-![jst_dash_preview](https://github.com/jazzyoki/ninaexporter/assets/70711565/54ef0a47-52a4-4a53-90f3-71158f7b6997)
+
+![jst_architecture](https://github.com/jazzyoki/ninaexporter/assets/70711565/ea1f877b-ad29-494c-8e8a-eb250aa23f4e)
